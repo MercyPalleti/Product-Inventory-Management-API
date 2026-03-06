@@ -1,0 +1,28 @@
+ python -m venv myenv
+
+ myenv\Scripts\activate 
+ deactivate(if needed)
+
+ pip list  --(pip,setuptools)default 
+
+ pip install fastapi uvicorn
+
+ uvicorn main:app --reload
+
+ ALL THE FUNCTIONS ARE ASYNC BY DEFAULT -- NO NEED MENTION ASYNC
+
+ dictionary --- append (to add new element into it)
+
+ {id} --- to fetch by id
+
+ ORM --- OBJECT RELATIONAL MAPPING -- objects(ex produts ojects Product(id=1, name="Laptop", price=1000, quantity=10, description="A high-performance laptop")) are mapped to rows
+SQL ALCHEMY 
+install sqlalchemy, psycopg2(driver for postgresql)
+
+SESSION --- to interact with database
+
+
+DEPENDENCY INJECTION -- TO AVOID db==session at every api || write session at once and use it everywhere
+  db=session ---- update the db with session and then use it everywhere
+  yield db ---waiting for other to use it and then close it after use
+  db.close() 
